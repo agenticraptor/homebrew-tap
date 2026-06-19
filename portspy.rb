@@ -11,7 +11,7 @@ class Portspy < Formula
   on_macos do
     if Hardware::CPU.intel?
       url "https://github.com/agenticraptor/portspy/releases/download/v0.1.0/portspy_0.1.0_darwin_amd64.tar.gz"
-      sha256 "ae8fe19644ec210d080c58499e9aa691009b73cf33f72ed8a7aae1a8ab0ea6a2"
+      sha256 "608ff538eeff946ee34fb702ee926641d46cad833ec67d2ca2a96e87309e5bad"
 
       define_method(:install) do
         bin.install "portspy"
@@ -19,7 +19,7 @@ class Portspy < Formula
     end
     if Hardware::CPU.arm?
       url "https://github.com/agenticraptor/portspy/releases/download/v0.1.0/portspy_0.1.0_darwin_arm64.tar.gz"
-      sha256 "b5d3c1b7a12530c18b3b34544e2af647906d19cfa6349a3a4ecc097d78a0687f"
+      sha256 "596180bb085f3c97877ec5cb333166072a0d96c77770c9d3a7fc23061c3531f1"
 
       define_method(:install) do
         bin.install "portspy"
@@ -30,14 +30,14 @@ class Portspy < Formula
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
       url "https://github.com/agenticraptor/portspy/releases/download/v0.1.0/portspy_0.1.0_linux_amd64.tar.gz"
-      sha256 "4ab60618f356fc39907de3be53438839d2c57cfba145a15e064c269c5b440d7e"
+      sha256 "edcb4df1fbd3c6efaacb70a6db2718470bb686062e71d64bdb78938dd7e3eac4"
       define_method(:install) do
         bin.install "portspy"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
       url "https://github.com/agenticraptor/portspy/releases/download/v0.1.0/portspy_0.1.0_linux_arm64.tar.gz"
-      sha256 "0332f49930b85e0f34e8aa7bdf24e388ee10dd64a3d49d2e1bd98392ab904323"
+      sha256 "3895cea6b0a7d898c0b6378a7ec4707ecb2032338208c76ae5d6e43bcccd35fb"
       define_method(:install) do
         bin.install "portspy"
       end
